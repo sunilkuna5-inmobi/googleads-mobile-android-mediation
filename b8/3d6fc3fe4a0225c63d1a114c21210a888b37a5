@@ -1,0 +1,14 @@
+ThirdPartyAdapters/inmobi/inmobi/src/test/kotlin/com/google/ads/mediation/inmobi/InMobiInitializerTest.kt
+  s_ac140963f91f65::t_a5116f91ee7adc 13-15,23,137-219
+ThirdPartyAdapters/inmobi/CHANGELOG.md
+  s_ac140963f91f65::t_8942a674ec56ab 3-5
+ThirdPartyAdapters/inmobi/inmobi/src/main/java/com/google/ads/mediation/inmobi/InMobiInitializer.java
+  s_ac140963f91f65::t_d76f89c48276d7 96,98,100,102,110,114
+  s_ac140963f91f65::t_14f728f5a5ea90 61-64,69,97,101,103,105-107,109,115,121-130,133,136-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "b83d6fc3fe4a0225c63d1a114c21210a888b37a5",
+  "prompts": {}
+}
