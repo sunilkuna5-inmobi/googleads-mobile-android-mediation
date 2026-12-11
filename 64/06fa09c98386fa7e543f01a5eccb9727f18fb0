@@ -1,0 +1,22 @@
+ThirdPartyAdapters/inmobi/inmobi/src/main/java/com/google/ads/mediation/inmobi/InMobiInitializer.java
+  s_ac140963f91f65::t_60a9612cbfb545 31-32,63-65,68-70,92-102,104,111-131,133,135-136,140-142,151-176
+ThirdPartyAdapters/inmobi/inmobi/src/test/kotlin/com/google/ads/mediation/inmobi/InMobiInitializerTest.kt
+  s_ac140963f91f65::t_48b403ad7fcfd3 54,67,80,89,99,155-156,176
+  s_ac140963f91f65::t_23ac3c721eb51a 180-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "6406fa09c98386fa7e543f01a5eccb9727f18fb0",
+  "prompts": {},
+  "sessions": {
+    "s_ac140963f91f65": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26407-3882-7ff3-b12e-a32cf10460d8",
+        "model": "unknown"
+      },
+      "human_author": "Sunil Kumar Reddy Kuna <sunil.reddy@inmobi.com>"
+    }
+  }
+}
