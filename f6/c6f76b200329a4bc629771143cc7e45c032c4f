@@ -1,0 +1,21 @@
+ThirdPartyAdapters/inmobi/CHANGELOG.md
+  s_ac140963f91f65::t_304a38093d09c2 7-16
+ThirdPartyAdapters/inmobi/inmobi/build.gradle
+  s_ac140963f91f65::t_1023480012146c 19,33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "f6c6f76b200329a4bc629771143cc7e45c032c4f",
+  "prompts": {},
+  "sessions": {
+    "s_ac140963f91f65": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a26407-3882-7ff3-b12e-a32cf10460d8",
+        "model": "unknown"
+      },
+      "human_author": "Sunil Kumar Reddy Kuna <sunil.reddy@inmobi.com>"
+    }
+  }
+}
